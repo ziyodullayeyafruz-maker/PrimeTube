@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniTube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <h1>🔥 PrimeTube</h1>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Videolarni qidiring..."
+    >
+
+    <button onclick="toggleDarkMode()">
+        🌙
+    </button>
+</header>
+
+    <main id="videos">
+
+        <div class="card">
+            <img src="https://picsum.photos/300/180?1">
+            <h3>JavaScript Darsi</h3>
+
+            <button onclick="like(this)">
+                👍 Like <span>0</span>
+            </button>
+
+            <button onclick="subscribe(this)">
+                Subscribe
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/180?2">
+            <h3>HTML Darsi</h3>
+
+            <button onclick="like(this)">
+                👍 Like <span>0</span>
+            </button>
+
+            <button onclick="subscribe(this)">
+                Subscribe
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/180?3">
+            <h3>CSS Darsi</h3>
+
+            <button onclick="like(this)">
+                👍 Like <span>0</span>
+            </button>
+
+            <button onclick="subscribe(this)">
+                Subscribe
+            </button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
